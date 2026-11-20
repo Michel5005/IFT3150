@@ -87,8 +87,16 @@ Sachant que le protoypage a déjà été conçue, la méthodologie qui sera util
 | Mise en commun 1                | 30 Septembre   | 30 Septembre  || ✅ Terminé |
 | Page Créer un club              | 30 Septembre   | 3 Octobre  || ✅ Terminé |
 | Page Modifier un club           | 3 Octobre   | 13 Octobre  || ✅ Terminé |
+| Composante Carte                | 2 Novembre   | 7 Novembre  || ✅ Terminé |
 | Dashboard "Gestion du club"     | 2 Novembre   | 7 Novembre  || ✅ Terminé |
-| Dashboard "Administration       | 2 Novembre   | 7 Novembre  || ✅ Terminé |
+| Dashboard "Administration"      | 2 Novembre   | 7 Novembre  || ✅ Terminé |
 | Mise en commun 2                | 7 Novembre   | 7 Novembre  || ✅ Terminé |
-| Mise en commun 3                | 23 Novembre   | 23 Novembre  || ⏳ À venir |
+| Intégration du dashboard "Gestion du club" au dashboard club       | 8 Novembre   | 13 Novembre  || ✅ Terminé |
+| Intégration du dashboard "Administration" au dashboard fédération     | 8 Novembre   | 13 Novembre  || ✅ Terminé |
+| Amélioration de l'interface dashboard club              | 16 Novembre   | 19 Novembre  || ✅ Terminé |
+| Amélioration de l'interface dashboard fédération        | 16 Novembre   | 19 Novembre  || ✅ Terminé |
+| Composante calendrier pour la page événement       | 18 Novembre   | 19 Novembre  || ✅ Terminé |
+| Page ClubEvenementPage          | 18 Novembre   | 19 Novembre  || ✅ Terminé |
+| Page FederationEvenementPage    | 18 Novembre   | 19 Novembre  || ✅ Terminé |
+| Mise en commun 3                | 27 Novembre   | 27 Novembre  || ⏳ À venir |
 | Présentation + Rapport          | 30 Novembre  | 4 Décembre | Présentation + Rapport              | ⏳ À venir  |
