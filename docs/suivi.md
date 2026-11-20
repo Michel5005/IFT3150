@@ -64,6 +64,16 @@ title: Suivi du projet
 - Rencontre avec l'équipe de la FAAQ
 - Mise en commune 2 (<a href="presentation.pdf" download="presentation.pdf">Télécharger le PDF</a>)
 
+## Semaine 8-14 novembre
+- Intégration des dashboards Gestion du club et Administration comme élément des dashboards Club et Fédération
+- Rencontre avec l'équipe de la FAAQ (Annulé)
+
+## Semaine 15-21 novembre
+- Création d'un composant pour la page événement
+- Création et completion des pages événements pour club et fédération
+- Amélioration des dashboards club et fédération
+- Rencontre avec l'équipe de la FAAQ
+
 ## Objectifs de la période
 - Clarifier la problématique
 - Explorer les solutions existantes
@@ -72,8 +82,12 @@ title: Suivi du projet
 ### Travail réalisé
 - Page CreationClubPage : Page pour créer un club
 - Page ModifierClubPage : Page pour modifier un club
-- Dashboard Gestion du club
-- Dashboard Administration
+- Dashboard Gestion du club (Intégré à la page de dashboard club)
+- Dashboard Administration (Intégré à la page de dashboard fédération)
+- Composante Carte : Regroupe des actions fesables dans des cartes ("tuiles") qui contient des redirections à des pages
+- Page ClubEvenementPage : Page qui permet de créer/modifier/supprimer un événement qui apparaît sur un calendrier
+- Page FederationEvenementPage : Page qui permet de créer/modifier/supprimer un événement qui apparaît sur un calendrier
+- Composante EventCalendar : Composante calendrier de la page événement (Interaction possible avec la composante)
 
 ### Décisions et ajustements
 - Abandon de rouler tous les microservices en même temps (Trop complexe)
