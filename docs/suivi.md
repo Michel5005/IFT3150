@@ -77,7 +77,7 @@ title: Suivi du projet
 ## Semaine 22-28 novembre
 - Ajout de comptes avec privilège club et privilège fédération dans mock du backend
 - Rencontre avec l'équipe de la FAAQ
-- Mise en commune 3
+- Mise en commune 3 (<a href="miseencommune3.pdf" download="miseencommune3.pdf">Télécharger le PDF</a>)
   
 ## Objectifs de la période
 - Clarifier la problématique
