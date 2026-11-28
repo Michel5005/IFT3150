@@ -62,7 +62,7 @@ title: Suivi du projet
 ## Semaine 1-7 novembre 
 - Implémentation des dashboards Gestion du club et Administration
 - Rencontre avec l'équipe de la FAAQ
-- Mise en commune 2 (<a href="presentation.pdf" download="presentation.pdf">Télécharger le PDF</a>)
+- Mise en commune 2 (<a href="miseencommune2.pdf" download="miseencommune2.pdf">Télécharger le PDF</a>)
 
 ## Semaine 8-14 novembre
 - Intégration des dashboards Gestion du club et Administration comme élément des dashboards Club et Fédération
