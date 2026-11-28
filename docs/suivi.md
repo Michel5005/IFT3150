@@ -74,6 +74,11 @@ title: Suivi du projet
 - Amélioration des dashboards club et fédération
 - Rencontre avec l'équipe de la FAAQ
 
+## Semaine 22-28 novembre
+- Ajout de comptes avec privilège club et privilège fédération dans mock du backend
+- Rencontre avec l'équipe de la FAAQ
+- Mise en commune 3
+  
 ## Objectifs de la période
 - Clarifier la problématique
 - Explorer les solutions existantes
