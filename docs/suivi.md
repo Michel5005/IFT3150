@@ -78,7 +78,22 @@ title: Suivi du projet
 - Ajout de comptes avec privilège club et privilège fédération dans mock du backend
 - Rencontre avec l'équipe de la FAAQ
 - Mise en commune 3 (<a href="miseencommune3.pdf" download="miseencommune3.pdf">Télécharger le PDF</a>)
-  
+
+## Semaine 29 novembre - 5 décembre
+- Amélioration des pages d'événements (Calendrier plus grand, événements plus lisibles, max d'événements afficher/jour maintenant à 3)
+- Configuration du mock backend avec les pages d'événements et création et modifier club
+- Ajout de ce que j'ai fait au github
+- Rencontre avec l'équipe de la FAAQ (absent)
+
+## Semaine 6-12 décembre
+- Finir site de suivi, références et synthèse
+- Finaliser la présentation finale
+- Finaliser le rapport
+
+## Semaine 13-19 décembre
+- Présentation finale (17 décembre à 11h)
+- Remise du rapport finale
+
 ## Objectifs de la période
 - Clarifier la problématique
 - Explorer les solutions existantes
@@ -93,11 +108,13 @@ title: Suivi du projet
 - Page ClubEvenementPage : Page qui permet de créer/modifier/supprimer un événement qui apparaît sur un calendrier
 - Page FederationEvenementPage : Page qui permet de créer/modifier/supprimer un événement qui apparaît sur un calendrier
 - Composante EventCalendar : Composante calendrier de la page événement (Interaction possible avec la composante)
+- Configuration du backend mock avec les pages faites plus haut 
 
 ### Décisions et ajustements
 - Abandon de rouler tous les microservices en même temps (Trop complexe)
 - Bypass le login afin de pouvoir développer l'interface sans avoir le backend
 - Possiblement changer de projet en fonction de la méthode de travail choisie par la FAAQ
+- Utiliser un backend mock afin de tester l'interface
 
 ### Difficultés rencontrées
 - Problème de configurations des microservices
