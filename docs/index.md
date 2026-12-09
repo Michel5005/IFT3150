@@ -60,6 +60,8 @@ Sachant que le protoypage a déjà été conçue, la méthodologie qui sera util
 
 !!! info
     Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
+    La synthese est disponible dans la page [Synthese](synthese.md).
+    Les références sont disponible dans la page [Références](references.md).
 
 | Activités                      | Début   |   Fin   | Livrable                            | Statut      |
 |--------------------------------|---------|---------|-------------------------------------|-------------|
@@ -79,5 +81,5 @@ Sachant que le protoypage a déjà été conçue, la méthodologie qui sera util
 | Composante calendrier pour la page événement       | 18 Novembre   | 19 Novembre  || ✅ Terminé |
 | Page ClubEvenementPage          | 18 Novembre   | 19 Novembre  || ✅ Terminé |
 | Page FederationEvenementPage    | 18 Novembre   | 19 Novembre  || ✅ Terminé |
-| Mise en commun 3                | 27 Novembre   | 27 Novembre  || ⏳ À venir |
-| Présentation + Rapport          | 30 Novembre  | 4 Décembre | Présentation + Rapport              | ⏳ À venir  |
+| Mise en commun 3                | 27 Novembre   | 27 Novembre  || ✅ Terminé |
+| Présentation + Rapport          | 17 Décembre  | 17 Décembre | Présentation + Rapport              | ⏳ À venir  |
