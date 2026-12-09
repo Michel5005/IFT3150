@@ -16,30 +16,22 @@ title: Vue d'ensemble du projet
     **Session**: Automne 2026  
     **Auteur(s)**: Michel Vuu (20278607)  
     **Thème(s)**: Développement web  
-    **Superviseur(s)**: Louis Edouard Lafontant 
-    **Collaborateur(s):** Massimo Costarella-Serra, Marc St-Pierre, Jasmin Robert
+    **Superviseur(s)**: Louis Edouard Lafontant Marc St-Pierre (Développeur) , Jasmin Robert (FAAQ)
+    **Collaborateur(s):** Massimo Costarella-Serra
 
 ## Description du projet
 
-> :bulb: N'oubliez pas d'effacer ou mettre en commentaires les notes (`>`) en début de section
+Le projet vise à créer une interface utilisateur qui sera utilisée par la Fédération des astronomes amateurs du Québec (FAAQ). Le but est de créer une interface intuitive et intéressante pour les utilisateurs.
+
+Pour l'instant, la FAAQ n'a qu'une page de connexion, les autres fonctionnalités de l'interface devront être créées dans le cadre du projet. Après le développement des différentes composantes, elles devront être présentées et approuvées par le comité de la FAAQ. Dans la version finale de l'interface, seules les pages et fonctionnalités qui ont été validées par le comité seront incluses.
 
 ### Contexte
 
-La Fédération des astronomes amateurs du Québec (FAAQ) regroupe 26 clubs et environ 2000 membres au Québec. Afin de gérer ses adhésions, ses paiements, ses communications et l'accès à ces services, elle utilise présentement des méthodes obsolètes, qui rend la maintenance difficile. La conception d'un backend Spring Boot a déjà été commencée par la FAAQ. Cependant, le frontend reste complètement à concevoir et à développer. Ce projet s'inscrit dans un chantier réel et actif, où l'équipe contribuera au backend et au frontend.
+Le projet se positionne dans un cadre organisationnel et technologique associé aux actions de la FAAQ. Ce projet vise à créer une interface qui facilite l'interaction avec les fonctionnalités et les informations fournies par l'organisation.
 
-Le backend Spring Boot est une architecture en micro services, c'est-à-dire que le backend est découpé est plusieurs petits services autonomes tel que chacun est en charge d'une fonction spécifique ainsi que sa propre base de données.
+D'un point de vue technologique, le projet vise à concevoir une interface utilisateur répondant aux exigences de la FAAQ. L'accent est mis sur la facilité de navigation, la transparence de l'affichage de l'information et la convivialité de l'utilisateur. L'interface doit aussi s'adapter à l'environnement technologique déjà en place au sein de l'organisation.
 
-L'architecture est le suivant:
-
-<img width="616" height="264" alt="image" src="https://github.com/user-attachments/assets/b0d16184-1ec3-4c47-8162-a658e6af21df" />
-
-Éris: Frontend React. Responsable de récolter des données et de les soumettre aux services.
-
-Hauméa: Responsable de la sécurité, c'est-à-dire gestion de l'authentification et la vérification des jetons d'accès. Selon la requête faite, elle redirige la requête vers les services pertinents.
-
-Cérès: Responsable des fonctionnalités affaires, c'est-à-dire la gestion des clubs, membres, abonnements, etc. Sa base de données ne contient ni numéro de carte de crédit ni mot de passe. Seule Hauméa peut utiliser les ressources de Cérès. 
-
-Chiron: Responsable des données et transactions bancaires. Sa base de données ne contient pas de numéro de carte en clair, mais plutôt un jeton que le service bancaire nous donnera quand viendra la vérification de la carte de crédit
+En ce qui concerne l'aspect organisationnel, le projet a pour objectif de répondre à une demande spécifique de la FAAQ en proposant une interface qui simplifie l'accès à ses services ou ses instruments pour les utilisateurs visés.
               
 ### Problématique
 
@@ -47,18 +39,7 @@ La FAAQ compte 26 clubs membres, environ 2000 membres et plus de 1200 transactio
 
 ### Proposition et objectifs
 
-Nous allons poursuivre le développement de la plateforme de gestion des membres de la FAAQ, en développant le frontend. De mon bord, je m'occuperais plus spécifiquement du côté admin, donc tout ce qui est question de gestion de privilèges, des clubs.
-
-Objectifs
-
-1. Comprendre l'architecture microservices Spring Boot déjà envisagée par la FAAQ
-2. Consolider et poursuivre le développement de certaines composantes
-3. Concevoir et développer le frontend de la plateforme
-4. Relier les interfaces aux services backend
-5. Documenter les choix de conception et les décisions techniques
-6. Produire un prototype fonctionnel exploitable qui couvre la gestion des membres, des familles, des clubs, des abonnements et des privilèges d'accès et des paiments/reçus
-7. (Bonus) Intégration avec le site WordPress actuel de la FAAQ
-
+Nous allons poursuivre le développement de la plateforme de gestion des membres de la FAAQ, en développant le frontend. De mon bord, je m'occuperais plus spécifiquement du côté admin, donc tout ce qui est question de gestion de privilèges, des clubs. L'interface doit permettre à un 
 
 ### Méthodologie
 
