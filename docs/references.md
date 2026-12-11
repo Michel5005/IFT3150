@@ -19,72 +19,33 @@ title: Travail réalisé
 
 ## Références utilisées
 
-> Selon la nature du projet, vous pouvez notamment référencer :
->
-> * articles scientifiques ou techniques ;
-> * livres et ouvrages de référence ;
-> * documentation officielle ;
-> * normes et spécifications ;
-> * bibliothèques, frameworks et outils importants ;
-> * jeux de données et API ;
-> * projets ou solutions existantes étudiées ;
-> * rapports, études ou publications institutionnelles ;
-> * ressources Web pertinentes.
->
-> Il n'est pas nécessaire de répertorier chaque page consultée. Privilégiez les références qui ont **réellement soutenu, orienté ou influencé votre travail**.
+### Librairies NPM
 
-### Présentation des références
+**NPM.** *react-calendar - Librairie Javascript*
+[https://www.npmjs.com/package/react-calendar]
 
-> Pour chaque référence importante, fournissez :
->
-> * les informations permettant d'identifier et de retrouver la source ;
-> * une courte justification de **1 à 2 phrases** expliquant son rôle dans le projet.
->
-> La justification peut notamment indiquer si la référence a servi à :
->
-> * comprendre le problème ;
-> * comparer des approches ;
-> * orienter un choix technique ;
-> * concevoir ou implémenter une solution ;
-> * définir une méthode d'évaluation ;
-> * interpréter des résultats.
+Cette librairie a été utilisée pour faire la composante EventCalendar, qui est un calendrier interactif avec laquelle les utilisateurs peuvent intéragir afin de créer, modifier ou supprimer des événements.
 
-### Exemple
+### Outils & technologies
 
-> **Mozilla Developer Network.** *Web APIs*.
-> https://developer.mozilla.org/
->
-> Cette documentation a été utilisée comme référence principale pour comprendre le fonctionnement des API Web exploitées dans l'application et valider certains choix d'implémentation.
+**Git.** *Documentation officielle*
+[https://git-scm.com/cheat-sheet]
 
-> **Nom de l'auteur.** *Titre de l'article*. Nom de la publication, année.
->
-> Cet article a permis de comparer différentes approches au problème étudié et a contribué au choix de la méthode retenue dans le projet.
+La documentation a servi de référence pour les commandes Git utilisées pour voir les modifications faites au projet, ainsi que de créer et fusionner des branches.
+
+**GeeksforGeeks.** *React - Apprendre React*
+[https://www.geeksforgeeks.org/]
+[https://www.geeksforgeeks.org/reactjs/reactjs-introduction/]
+[https://www.geeksforgeeks.org/typescript/building-reusable-components-in-react-with-typescript-generics/]
+
+La documentation React a aidé pour le développement de l'interface, plus spécifiquement pour la création des composantes réutilisables et des interations utilisateurs.
 
 ## Utilisation de l'intelligence artificielle
 
-> Documentez les principaux usages de **systèmes d'intelligence artificielle générative ou d'assistants basés sur des modèles de langage** dans le cadre du projet.
->
-> L'objectif n'est pas de retranscrire l'ensemble des conversations ou requêtes effectuées, mais de rendre explicite **le rôle joué par ces outils dans votre démarche**.
+**Gemini 4 (Mode AI sur google)**
 
-### Pour chaque outil utilisé
+Gemini a été utilisé comme assistant de rechercher pour explorer les différentes pistes liées au composant *EventCalendar*, un calendrier interactif. Il a permis de trouver des solutions alternatives ne nécessitant pas l'utilisation d'API externes, mais plutôt l'utilisation de librairies comme *react-calendar* qui a été retenue dans le projet.
 
-> Indiquez, lorsque pertinent :
->
-> * le nom de l'outil ou du modèle utilisé ;
-> * les principales tâches pour lesquelles il a été employé ;
-> * la manière dont les résultats produits ont été vérifiés, adaptés ou intégrés au projet ;
-> * les limites ou problèmes rencontrés lors de son utilisation.
+**Copilot (Edge)**
 
-### Exemple
-
-> **ChatGPT — OpenAI**
->
-> Utilisé principalement pour explorer différentes stratégies de traitement des données et générer des pistes d'implémentation. Les propositions obtenues ont été vérifiées à partir de la documentation officielle et adaptées à l'architecture du projet avant leur intégration.
-
-> **GitHub Copilot**
->
-> Utilisé ponctuellement pour assister la rédaction de code répétitif et de tests. Le code généré a été révisé et testé par l'équipe avant d'être conservé dans le projet.
-
-## Références
-
-> Ajoutez vos références ci-dessous en utilisant une présentation cohérente.
+Copilot a été utilisé comme assistant de développement pour régler plusieurs problèmes liées aux micro services. Il a également été utilisé pour m'aider avec mes lacunes en CSS ainsi que pour l'intégration du backend simulé avec les pages que j'ai développé. Les suggesetions que Copilot m'a proposées ont été relues et vérifiés par de nombreuses compilations, des tests fonctionnels et des vérifications manuelles avant d'être gardés. Copilot a été utilisé comme outil d'assistance et n'a pas remplacé la validation du code par l'équipe.
