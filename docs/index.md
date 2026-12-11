@@ -39,22 +39,21 @@ La FAAQ compte 26 clubs membres, environ 2000 membres et plus de 1200 transactio
 
 ### Proposition et objectifs
 
-Nous allons poursuivre le développement de la plateforme de gestion des membres de la FAAQ, en développant le frontend. De mon bord, je m'occuperais plus spécifiquement du côté admin, donc tout ce qui est question de gestion de privilèges, des clubs. L'interface doit permettre à un 
+La proposition vise à développer une interface utilisateur complète pour la FAAQ. En vue de ce projet, mes tâches consistent à développer les composantes nécessaires en React qui permettraient à un utilisateur de créer et modifier un club et de pouvoir créer des événements, ainsi qu'à peaufiner les dashboards club et fédération de sorte à faciliter l'utilisation de la plateforme et à afficher les informations pertinentes. 
+
+L'interface doit permettre à l'utilisateur qui est administrateur d'un club de pouvoir modifier les informations du club. Ce même utilisateur devrait aussi pouvoir créer des événements à partir d'un calendrier interactif. Elle doit également permettre à un utilisateur ayant les privilèges de type fédération de créer un club et de lui aussi créer des événements à partir d'un calendrier interactif. Les événements doivent être modifiables et supprimables.
+
+Les principaux objectifs sont donc de développer une interface intuitive, de faciliter l'utilisation des services qu'offre la plateforme.
 
 ### Méthodologie
 
-Sachant que le protoypage a déjà été conçue, la méthodologie qui sera utilisé est le suivant:
+Pour ce projet, le développement de la plateforme sera fait de manière itérative. Pour commencer, il faut identifier les besoins et les fonctionnalités nécessaires pour déterminer quelles composantes doivent être développées. Ces composantes seront ensuite développées en React. La priorité sera mise sur l'expérience utilisateur, sur la cohérence visuelle des différentes pages et sur le bon déroulement des fonctionnalités associées aux actions possibles d'un club et des événements.
 
-1. Analyse : Étudiez le backend Spring Boot existant, et analyse des demandes de la FAAQ
-2. Développement avec le modèle Sprint : Développer de manière itérative rapides le backend et frontend, avec démonstration au superviseur et feedback à la fin d'une itération
-3. Intégration continue : Envoie le code à la branche principale quand une tâche a été complétée
-4. Documentation : Prendre en notes chaque décision prise tout au long du projet
+Au cours du développement, les différentes composantes qui auront été développées pourront être présentées aux responsables du projet afin d'obtenir leurs avis et de faire des ajustements si nécessaire. Avant l'intégration des composantes dans la version définitive de l'interface, une vérification finale sera faite par le comité de la FAAQ.
 
 ### Validation et Évaluation
 
-- Scénarios principales : Visitez chaque action possible (Inscription d'un membre, gestion de club, etc)
-- Tests : Tests unitaires et d'intégration sur les interfaces ainsi que sur le backend
-- Feedback utilisateurs : Rétroaction sur les prototypes présentées à chaque itérations par membres de la FAAQ
+La validation et l'évaluation de l'interface et de ses composantes seront faites avec l'aide du comité de la FAAQ. Les pages et fonctionnalités développées seront montrées au comité pour donner des avis sur leur performance et s'ils correspondent bien aux besoins. Ces avis aideront à identifier les aspects qui ont besoin d'être améliorés ou refaits. Ensuite, des ajustements pourraient par la suite être faits sur l'interface en fonction des avis reçus.
 
 ## Échéancier (Pas Finale)
 
