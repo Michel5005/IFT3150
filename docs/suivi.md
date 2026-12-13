@@ -10,15 +10,6 @@ title: Suivi du projet
     }
 </style>
 
-# Suivi de projet
-
-> :bulb: Cette page documente l’évolution du projet dans le temps.
-> Elle sert à rendre visibles les décisions, ajustements et apprentissages.
-> Les entrées peuvent être hebdomadaires ou bi-hebdomadaires.  
-> N'oubliez pas d’effacer ou de mettre en commentaires les notes (`>`) avant la remise finale.
-
----
-
 ## Semaine 16-22 août
 - Confirmation par courriel du projet par Louis
 
@@ -91,6 +82,7 @@ title: Suivi du projet
 - Finaliser le rapport
 
 ## Semaine 13-19 décembre
+- Finir site de suivi, références et synthèse
 - Présentation finale (17 décembre à 11h)
 - Remise du rapport finale
 
