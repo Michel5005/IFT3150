@@ -17,11 +17,13 @@ title: Travail réalisé
 ### Librairies NPM
 
 **NPM.** *react-calendar - Librairie Javascript*
+
 <https://www.npmjs.com/package/react-calendar>
 
 Cette librairie a été utilisée pour faire la composante EventCalendar, qui est un calendrier interactif avec laquelle les utilisateurs peuvent intéragir afin de créer, modifier ou supprimer des événements.
 
 **NPM.** *lunarphase - Librairie Javascript*
+
 <https://www.npmjs.com/package/lunarphase-js>
 
 Cette librairie a été utilisée pour afficher les phases de la Lune sur le calendrier intéractif.
@@ -29,13 +31,17 @@ Cette librairie a été utilisée pour afficher les phases de la Lune sur le cal
 ### Outils & technologies
 
 **Git.** *Documentation officielle*
+
 <https://git-scm.com/cheat-sheet>
 
 La documentation a servi de référence pour les commandes Git utilisées pour voir les modifications faites au projet, ainsi que de créer et fusionner des branches.
 
 **GeeksforGeeks.** *React - Apprendre React*
+
 <https://www.geeksforgeeks.org/>
+
 <https://www.geeksforgeeks.org/reactjs/reactjs-introduction/>
+
 <https://www.geeksforgeeks.org/typescript/building-reusable-components-in-react-with-typescript-generics/>
 
 La documentation React a aidé pour le développement de l'interface, plus spécifiquement pour la création des composantes réutilisables et des interations utilisateurs.
