@@ -42,7 +42,7 @@ En ce qui concerne l'aspect organisationnel, le projet a pour objectif de répon
               
 ### Problématique
 
-La FAAQ compte 26 clubs membres, environ 2000 membres et plus de 1200 transactions annuelles. Présentement, elle utilise un système d'adhésion, WordPress avec des plugins, MailChimp et ARMember. Ces outils sont peu intégrés, dispersés et les mises à jour doivent être fait manuellement. Ceci entraîne des coûts élevés, des données qui se repètent, un service à la clientèle insuffisant ainsi qu'une gestion complexe. La FAAQ cherche donc une plateforme qui regrouperait la gestion des membres, des communications, des paiements, des inscriptions et des accès. Ceci permettrait de réduire les coûts, améliorer l'efficacité ainsi qu'offrir une experience meilleure et moderne aux utilisateurs
+La FAAQ compte 26 clubs membres, environ 2000 membres et plus de 1200 transactions annuelles. Présentement, elle utilise un système d'adhésion, WordPress avec des plugins, MailChimp et ARMember. Ces outils sont peu intégrés, dispersés et les mises à jour doivent être fait manuellement. Ceci entraîne des coûts élevés, des données qui se repètent, un service à la clientèle insuffisant ainsi qu'une gestion complexe. La FAAQ cherche donc une plateforme qui regrouperait la gestion des membres, des communications, des paiements, des inscriptions et des accès. Ceci permettrait de réduire les coûts, améliorer l'efficacité ainsi qu'offrir une experience meilleure et moderne aux utilisateurs.
 
 ### Proposition et objectifs
 
@@ -83,4 +83,5 @@ La validation et l'évaluation de l'interface et de ses composantes seront faite
 | Page ClubEvenementPage          | 18 Novembre   | 19 Novembre  || ✅ Terminé |
 | Page FederationEvenementPage    | 18 Novembre   | 19 Novembre  || ✅ Terminé |
 | Mise en commun 3                | 27 Novembre   | 27 Novembre  || ✅ Terminé |
+| Finaliser site de suivi         | 27 Novembre   | 17 Décembre  || En cours |
 | Présentation + Rapport          | 17 Décembre  | 17 Décembre | Présentation + Rapport              | ⏳ À venir  |
