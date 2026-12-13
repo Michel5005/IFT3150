@@ -12,12 +12,19 @@ title: Vue d'ensemble du projet
 
 # Vue d'ensemble du projet
 
-!!! info "Informations générales"
-    **Session**: Automne 2026  
-    **Auteur(s)**: Michel Vuu (20278607)  
-    **Thème(s)**: Développement web  
-    **Superviseur(s)**: Louis Edouard Lafontant Marc St-Pierre (Développeur) , Jasmin Robert (FAAQ)
-    **Collaborateur(s):** Massimo Costarella-Serra
+**Informations générales**
+
+**Session**: Automne 2026  
+**Auteur(s)**: Michel Vuu (20278607)  
+**Thème(s)**: Développement web  
+**Superviseur(s)**: Louis Edouard Lafontant Marc St-Pierre (Développeur) , Jasmin Robert (FAAQ)
+**Collaborateur(s):** Massimo Costarella-Serra
+
+Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
+    
+La synthese est disponible dans la page [Synthese](synthese.md).
+    
+Les références sont disponible dans la page [Références](references.md).
 
 ## Description du projet
 
@@ -56,14 +63,6 @@ Au cours du développement, les différentes composantes qui auront été dével
 La validation et l'évaluation de l'interface et de ses composantes seront faites avec l'aide du comité de la FAAQ. Les pages et fonctionnalités développées seront montrées au comité pour donner des avis sur leur performance et s'ils correspondent bien aux besoins. Ces avis aideront à identifier les aspects qui ont besoin d'être améliorés ou refaits. Ensuite, des ajustements pourraient par la suite être faits sur l'interface en fonction des avis reçus.
 
 ## Échéancier (Pas Finale)
-
-!!! info "Info"
-Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
-    
-La synthese est disponible dans la page [Synthese](synthese.md).
-    
-Les références sont disponible dans la page [Références](references.md).
-
 
 | Activités                      | Début   |   Fin   | Livrable                            | Statut      |
 |--------------------------------|---------|---------|-------------------------------------|-------------|
