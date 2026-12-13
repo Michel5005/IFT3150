@@ -41,7 +41,7 @@ La FAAQ compte 26 clubs membres, environ 2000 membres et plus de 1200 transactio
 
 La proposition vise à développer une interface utilisateur complète pour la FAAQ. En vue de ce projet, mes tâches consistent à développer les composantes nécessaires en React qui permettraient à un utilisateur de créer et modifier un club et de pouvoir créer des événements, ainsi qu'à peaufiner les dashboards club et fédération de sorte à faciliter l'utilisation de la plateforme et à afficher les informations pertinentes. 
 
-L'interface doit permettre à l'utilisateur qui est administrateur d'un club de pouvoir modifier les informations du club. Ce même utilisateur devrait aussi pouvoir créer des événements à partir d'un calendrier interactif. Elle doit également permettre à un utilisateur ayant les privilèges de type fédération de créer un club et de lui aussi créer des événements à partir d'un calendrier interactif. Les événements doivent être modifiables et supprimables.
+L'interface doit permettre à l'utilisateur qui est administrateur d'un club de pouvoir modifier les informations du club. Ce même utilisateur devrait aussi pouvoir créer, modifier et supprimer des événements. Elle doit également permettre à un utilisateur ayant les privilèges de type fédération de créer un club et de lui aussi créer, modifier et supprimer des événements.
 
 Les principaux objectifs sont donc de développer une interface intuitive, de faciliter l'utilisation des services qu'offre la plateforme.
 
@@ -57,10 +57,13 @@ La validation et l'évaluation de l'interface et de ses composantes seront faite
 
 ## Échéancier (Pas Finale)
 
-!!! info
-    Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
-    La synthese est disponible dans la page [Synthese](synthese.md).
-    Les références sont disponible dans la page [Références](references.md).
+!!! info "Info"
+Le suivi complet est disponible dans la page [Suivi de projet](suivi.md).
+    
+La synthese est disponible dans la page [Synthese](synthese.md).
+    
+Les références sont disponible dans la page [Références](references.md).
+
 
 | Activités                      | Début   |   Fin   | Livrable                            | Statut      |
 |--------------------------------|---------|---------|-------------------------------------|-------------|
