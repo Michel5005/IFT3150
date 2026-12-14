@@ -13,29 +13,13 @@ title: Synthèse
 
 # Évaluation
 
-> :bulb: Cette page présente une vue d'ensemble du projet, depuis les études réalisées avant le développement jusqu'au bilan final.
-> Elle ne remplace pas le rapport final. Elle permet plutôt de documenter progressivement les principales décisions, réalisations et conclusions du projet.
-
-## Structure suggérée
-
-> La structure suivante est donnée à titre indicatif.  
-> Vous pouvez l’adapter selon la nature du projet.
-
 ### 1. Études préliminaires
 
-> Présentez les travaux qui ont permis de **mieux comprendre le problème et d'orienter le projet**.
->
-> Selon votre projet, cela peut notamment comprendre :
->
-> * l'analyse du contexte et du problème ;
-> * l'étude des besoins ou des utilisateurs ;
-> * l'exploration d'une base de code, de données ou d'une infrastructure existante ;
-> * l'étude de solutions, outils ou technologies existants ;
-> * des prototypes ou expérimentations exploratoires ;
-> * l'analyse de contraintes techniques ou organisationnelles ;
-> * les choix de conception ou d'approche qui en découlent.
->
-> Il ne s'agit pas de documenter toutes vos recherches, mais de présenter les éléments qui ont **réellement influencé la direction prise par le projet**.
+Ce projet cherche à faciliter les interactions des membres avec la Fédération des astronomes amateurs du Québec (FAAQ). Celles-ci consistent en la gestion de leur compte et profil, la recherche de clubs, les abonnements, l'accès aux événements, la gestion de club, la gestion de fédération et la gestion de co-membres. Pour ce qui est l'analyse des besoins, il n'était pas nécessaire dans notre cas. Les besoins avaient déjà été bien établi par les étudiants précédents. Or, Massimo et moi on a été mis à continuer le début d'interface que Yassine avait commencé. Les besoins établis nous montrent l'importance de développer une interface intuitive, ainsi que les trois niveaux de privilèges: membre, club et fédération.
+
+L'étude du système existant a permis de comprendre l'architecture de la plateforme. La plateforme utilise une architecture de plusieurs microservices, dont Cérès pour la gestion des clubs et abonnements, Chiron pour le traitement des opérations bancaires, Hauméa pour l'authentification et la gestion des comptes utilisateurs et Éris qui est le frontend ce dont on travaille pour ce projet. On a rencontré beaucoup de problèmes lors de la configuration de ces microservices localement et donc on s'est décidé sur une approche plus indépendante. Cette approche étant de développer l'interface et utiliser un environnement simulé afin de pouvoir tester les principaux scénarios sans avoir besoin de dépendre sur les microservices.
+
+Pour ce projet, le développement de l'interface est réalisé en React et TypeScript. L'intégration prévue avec les services repose sur des clients générés à partir de contrats OpenAPI, et un backend simulé pour tester les fonctionnalités développées. De plus, l'API Geoapify a été intégrée afin de moderniser et de faciliter la saisie des adresses. Et puis, l'API de test de Moneris pour simuler les paiements faites sur la plateforme. 
 
 ### 2. Réalisation
 
@@ -56,6 +40,7 @@ title: Synthèse
 >
 > L'objectif est de montrer **ce qui a effectivement été accompli**, et non de dresser simplement la liste des tâches réalisées.
 
+
 ### 3. Évaluation
 
 > Présentez comment vous avez **vérifié, testé, évalué ou validé** les résultats du projet.
@@ -75,6 +60,7 @@ title: Synthèse
 > Présentez les principaux résultats obtenus et ce qu'ils permettent de conclure.
 >
 > Lorsque certaines réalisations n'ont pas pu être évaluées formellement, indiquez clairement **ce qui a pu être vérifié et ce qui reste à valider**.
+
 
 ### 4. Bilan
 
