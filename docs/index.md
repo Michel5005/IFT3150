@@ -83,5 +83,5 @@ La validation et l'évaluation de l'interface et de ses composantes seront faite
 | Page ClubEvenementPage          | 18 Novembre   | 19 Novembre  || ✅ Terminé |
 | Page FederationEvenementPage    | 18 Novembre   | 19 Novembre  || ✅ Terminé |
 | Mise en commun 3                | 27 Novembre   | 27 Novembre  || ✅ Terminé |
-| Finaliser site de suivi         | 27 Novembre   | 17 Décembre  || En cours |
+| Finaliser site de suivi         | 27 Novembre   | 15 Décembre  || ✅ Terminé |
 | Présentation + Rapport          | 17 Décembre  | 17 Décembre | Présentation + Rapport              | ⏳ À venir  |
