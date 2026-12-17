@@ -46,6 +46,12 @@ La documentation a servi de référence pour les commandes Git utilisées pour v
 
 La documentation React a aidé pour le développement de l'interface, plus spécifiquement pour la création des composantes réutilisables et des interations utilisateurs.
 
+**React (Documentation officielle)** - *Apprendre React*
+
+<https://react.dev/>
+
+La documentation officielle de React a aidé pour la gestion des états.
+
 ## Utilisation de l'intelligence artificielle
 
 **Gemini 4 (Mode AI sur google)**
