@@ -14,7 +14,7 @@ title: Travail réalisé
 
 ## Références utilisées
 
-## Ressources pour formule d'approximation des phases de la Lune
+### Ressources pour formule d'approximation des phases de la Lune
 
 **NASA.** *Apprendre ce qu'est un mois synodique*
 
