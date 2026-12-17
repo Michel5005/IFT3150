@@ -50,7 +50,7 @@ La documentation React a aidé pour le développement de l'interface, plus spéc
 
 <https://react.dev/>
 
-La documentation officielle de React a aidé pour la gestion des états.
+La documentation officielle de React a été une ressource essentielle puisque le projet est en React. Elle a été très utile pour tout ce qui était gestion d'état et la création de fonctions.
 
 ## Utilisation de l'intelligence artificielle
 
