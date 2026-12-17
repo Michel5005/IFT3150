@@ -14,19 +14,37 @@ title: Travail réalisé
 
 ## Références utilisées
 
+## Ressources pour formule d'approximation des phases de la Lune
+
+**NASA.** *Apprendre ce qu'est un mois synodique*
+
+<https://eclipse.gsfc.nasa.gov/SEhelp/moonorbit.html>
+
+Ce site explique ce qu'est un mois synodique, qui est utilisé dans le formule.
+
+**Calculatrice pour phase lunaire.** *
+
+<https://calcwisee.com/astronomy/moon-phase-calculator>
+
+Le site montre la formule utilisée pour calculer la phase de la Lune a une date précise. La formule utilisée pour le calendrier est modifié et n'utilise pas le calcul de la fraction illuminée (illumination = (1- cos 2π * phase) / 2).
+
+<https://theskylive.com/moon-calendar?year=2000&month=01>
+
+La date de référence utilisée pour le calcul est le 6 janvier 2000 qui est une nouvelle lune.
+
 ### Librairies NPM
 
-**NPM.** *react-calendar - Librairie Javascript*
+**NPM.** *react-calendar - Librairie Javascript* 
 
 <https://www.npmjs.com/package/react-calendar>
 
 Cette librairie a été utilisée pour faire la composante EventCalendar, qui est un calendrier interactif avec laquelle les utilisateurs peuvent intéragir afin de créer, modifier ou supprimer des événements.
 
-**NPM.** *lunarphase - Librairie Javascript*
+**NPM.** *lunarphase - Librairie Javascript (N'est plus utilisé)*
 
 <https://www.npmjs.com/package/lunarphase-js>
 
-Cette librairie a été utilisée pour afficher les phases de la Lune sur le calendrier intéractif.
+Cette librairie a été utilisée pour afficher les phases de la Lune sur le calendrier interactif. (Librairie a été remplacé pour une formule d'approximation afin de réduire la dépendance).
 
 ### Outils & technologies
 
