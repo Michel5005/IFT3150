@@ -85,7 +85,7 @@ title: Suivi du projet
 
 ## Semaine 13-19 décembre
 - Finir site de suivi, références et synthèse
-- Présentation finale (17 décembre à 11h)
+- Présentation finale (17 décembre à 11h) (<a href="presentationfinale.pdf" download="presentationfinale.pdf">Télécharger le PDF</a>)
 - Remise du rapport finale
 
 ## Objectifs de la période
